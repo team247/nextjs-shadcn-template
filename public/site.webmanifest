@@ -1,0 +1,8 @@
+{
+  "name": "Next.js Template",
+  "short_name": "Template",
+  "icons": [],
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}
