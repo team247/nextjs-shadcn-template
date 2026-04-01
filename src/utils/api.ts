@@ -1,4 +1,8 @@
-import axios, { AxiosResponse, InternalAxiosRequestConfig } from "axios";
+import axios, {
+  AxiosError,
+  AxiosResponse,
+  InternalAxiosRequestConfig,
+} from "axios";
 
 /**
  * Example API client configuration
@@ -18,7 +22,7 @@ api.interceptors.request.use(
     // Example: config.headers["X-Custom-Header"] = "value";
     return config;
   },
-  (error) => {
+  (error: AxiosError) => {
     return Promise.reject(error);
   },
 );
@@ -28,7 +32,7 @@ api.interceptors.response.use(
   (response: AxiosResponse) => {
     return response;
   },
-  (error) => {
+  (error: AxiosError) => {
     // Handle errors globally
     console.error("API Error:", error);
     return Promise.reject(error);
